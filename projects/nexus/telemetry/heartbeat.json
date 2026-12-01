@@ -2,24 +2,14 @@
  "also_caught": [],
  "archive": {
   "latest": {
-   "day": "2026-11-27",
+   "day": "2026-11-30",
    "state": "shipped"
   },
   "not_safe": 1
  },
- "case_of_day": {
-  "band": "Critical",
-  "facts": "PAT008 · Critical · score 25 · 2 signals",
-  "story": "In this planted test scheme, a group of vessels, owners and managers formed a network that behaved like a hidden fleet, obscuring who owned the ships and where cargo came from. Each ship looked ordinary alone. NEXUS connected the network. The case scored 25 (Critical), and its strongest single signal was a counterparty that matched a watch list. It was referred to the nominated officer for a suspicious activity report.",
-  "title": "Hidden network"
- },
+ "case_of_day": null,
  "dashboard": {
   "backlog": [
-   {
-    "day": "2026-11-02",
-    "new_breaches": 256,
-    "unassigned": 2249
-   },
    {
     "day": "2026-11-03",
     "new_breaches": 78,
@@ -114,19 +104,14 @@
     "day": "2026-11-27",
     "new_breaches": 0,
     "unassigned": 243
+   },
+   {
+    "day": "2026-11-30",
+    "new_breaches": 1,
+    "unassigned": 243
    }
   ],
   "flow": [
-   {
-    "by_band": {
-     "Critical": 8,
-     "High": 0,
-     "Medium": 1
-    },
-    "day": "2026-11-02",
-    "sars": 5,
-    "state": "ok"
-   },
    {
     "by_band": {
      "Critical": 4,
@@ -316,13 +301,23 @@
     "day": "2026-11-27",
     "sars": 8,
     "state": "ok"
+   },
+   {
+    "by_band": {
+     "Critical": 2,
+     "High": 0,
+     "Medium": 3
+    },
+    "day": "2026-11-30",
+    "sars": 2,
+    "state": "ok"
    }
   ],
   "kpis": {
-   "new_breaches": 0,
-   "new_cases": 12,
+   "new_breaches": 1,
+   "new_cases": 5,
    "new_cases_opening": false,
-   "sars_to_date": 1045,
+   "sars_to_date": 1047,
    "unassigned": 243,
    "unassigned_change": 0
   },
@@ -520,22 +515,13 @@
      "stage": "Submitted"
     },
     {
-     "count": 1044,
+     "count": 1046,
      "stage": "Acknowledged"
     }
    ]
   }
  },
  "days": [
-  {
-   "alerts": 1500,
-   "day": "2026-11-02",
-   "decided": 5,
-   "opening_load": false,
-   "reason": null,
-   "recovered_on": null,
-   "status": "ok"
-  },
   {
    "alerts": 1500,
    "day": "2026-11-03",
@@ -706,10 +692,29 @@
    "reason": null,
    "recovered_on": null,
    "status": "ok"
+  },
+  {
+   "alerts": 1400,
+   "day": "2026-11-30",
+   "decided": 5,
+   "opening_load": false,
+   "reason": null,
+   "recovered_on": null,
+   "status": "ok"
   }
  ],
  "engineering": {
   "history": [
+   {
+    "days": [
+     "2026-11-30"
+    ],
+    "outcome": "OK",
+    "reason": "",
+    "run": "2026-12-01T05-30-00",
+    "seconds": 1004.1,
+    "slowest_step": "batch"
+   },
    {
     "days": [
      "2026-11-27"
@@ -899,16 +904,6 @@
     "run": "2026-11-04T05-30-06",
     "seconds": 351.9,
     "slowest_step": "batch"
-   },
-   {
-    "days": [
-     "2026-11-02"
-    ],
-    "outcome": "OK",
-    "reason": "",
-    "run": "2026-11-03T05-30-06",
-    "seconds": 348.0,
-    "slowest_step": "batch"
    }
   ],
   "phases": [
@@ -944,14 +939,14 @@
   "pinned": [],
   "queue": {
    "backlog_trend": [
-    2456,
     2467,
     2477,
     2493,
-    2505
+    2505,
+    2510
    ],
-   "breaches_today": 0,
-   "open": 2505,
+   "breaches_today": 1,
+   "open": 2510,
    "qa_open": 1271,
    "sanctions_open": 243,
    "unassigned": 243
@@ -967,11 +962,11 @@
    },
    "feeds": {
     "day_status": "READY",
-    "loaded": 8,
-    "of": 8
+    "loaded": 13,
+    "of": 13
    },
    "runs": {
-    "avg_seconds": 578.2,
+    "avg_seconds": 611.0,
     "clean": 20,
     "of": 20
    }
@@ -979,8 +974,116 @@
  },
  "estate": "living-01",
  "learning": {
-  "as_of": "2026-11-24T12:00:00+00:00",
+  "as_of": "2026-11-28T19:00:00+00:00",
   "events": [
+   {
+    "at": "2026-11-28T19:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-29 of CMI010: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-11-28T19:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-32 of CMI010: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-11-28T19:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-33 of PAT005: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-11-28T19:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-30 of SAN004: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-11-28T19:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-31 of SAN004: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-11-28T19:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-34 of SAN004: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": "U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC) · Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of",
+    "internal": "corroborates CMI010",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": "OFAC · Iran-related Designations",
+    "internal": "corroborates CMI010",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-29 of CMI010: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-32 of CMI010: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": "OFAC · Iran-related Designations",
+    "internal": "corroborates PAT005",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-33 of PAT005: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": "U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC) · Iran-related Designations; Updates to Certain Iran-related Listings; Publication of Iran-related OFAC Alert; Issuance of",
+    "internal": "corroborates SAN004",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": "U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC) · Counter Terrorism Designations",
+    "internal": "corroborates SAN004",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": "OFAC · Iran-related Designations",
+    "internal": "corroborates SAN004",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-30 of SAN004: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-31 of SAN004: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-11-28T18:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-34 of SAN004: raised",
+    "kind": "rereview_raised"
+   },
    {
     "at": "2026-11-24T12:00:00+00:00",
     "external": null,
@@ -1416,27 +1519,27 @@
   ]
  },
  "living_since": "2026-10-15",
- "no_scheme_text": null,
+ "no_scheme_text": "No planted scheme surfaced today",
  "provenance": {
   "authority": "LOCKED",
-  "fc10_commit": "15c4e3529cb7cd1b1ebc2512a30ded1687313493",
-  "run_id": "2026-11-30T05-30-06",
+  "fc10_commit": "207ea017d4293335da1e5bedca2901d421ed33f8",
+  "run_id": "2026-12-01T05-30-00",
   "titles_from": "fc-08"
  },
- "published_at": "2026-11-30T05:48:50+00:00",
+ "published_at": "2026-12-01T05:49:15+00:00",
  "pulse_note": null,
  "risk": {
-  "critical": 8,
+  "critical": 2,
   "days_known": 20,
   "level": "Normal",
-  "reason": "Critical cases 8 vs a usual 10.6 · SAR referrals 8 vs a usual 49.1",
-  "sars": 8,
-  "usual_critical": 10.55,
-  "usual_sars": 49.1
+  "reason": "Critical cases 2 vs a usual 7.8 · SAR referrals 2 vs a usual 49.2",
+  "sars": 2,
+  "usual_critical": 7.85,
+  "usual_sars": 49.25
  },
  "running": {
-  "as_of": "2026-11-30T05:46:32+00:00",
-  "avg_seconds": 578.2,
+  "as_of": "2026-12-01T05:46:48+00:00",
+  "avg_seconds": 611.0,
   "clean": 20,
   "of": 20
  },
@@ -1450,17 +1553,17 @@
   "honesty": "A simulated bank, run every business morning at 05:30 the way a production monitoring system would be. It catches the laundering planted in it.",
   "of": 20,
   "on_time": 20,
-  "reporting_day": "2026-11-27",
-  "reporting_label": "Friday's activity, processed Monday 05:30 UK time",
+  "reporting_day": "2026-11-30",
+  "reporting_label": "Monday's activity, processed Tuesday 05:30 UK time",
   "running": true
  },
  "synthetic": true,
  "today": {
-  "critical": 8,
-  "day": "2026-11-27",
+  "critical": 2,
+  "day": "2026-11-30",
   "intake_transactions": 400,
-  "new_cases": 12,
-  "run_seconds": 985.7,
-  "sars": 8
+  "new_cases": 5,
+  "run_seconds": 1004.1,
+  "sars": 2
  }
 }
