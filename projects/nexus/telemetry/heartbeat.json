@@ -2,19 +2,19 @@
  "also_caught": [],
  "archive": {
   "latest": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "state": "shipped"
   },
   "not_safe": 1
  },
- "case_of_day": null,
+ "case_of_day": {
+  "band": "Critical",
+  "facts": "PAT001 · Critical · score 25 · 2 signals",
+  "story": "In this planted test scheme, companies that looked unrelated shared a person who directed or controlled them. Each company had ordinary filings on its own. NEXUS connected them through that shared person. The case scored 25 (Critical), and its strongest single signal was a counterparty that matched a watch list. It was referred to the nominated officer for a suspicious activity report.",
+  "title": "Hidden network"
+ },
  "dashboard": {
   "backlog": [
-   {
-    "day": "2026-11-03",
-    "new_breaches": 78,
-    "unassigned": 2249
-   },
    {
     "day": "2026-11-04",
     "new_breaches": 5,
@@ -109,19 +109,14 @@
     "day": "2026-11-30",
     "new_breaches": 1,
     "unassigned": 243
+   },
+   {
+    "day": "2026-12-01",
+    "new_breaches": 0,
+    "unassigned": 243
    }
   ],
   "flow": [
-   {
-    "by_band": {
-     "Critical": 4,
-     "High": 0,
-     "Medium": 1
-    },
-    "day": "2026-11-03",
-    "sars": 2,
-    "state": "ok"
-   },
    {
     "by_band": {
      "Critical": 8,
@@ -311,13 +306,23 @@
     "day": "2026-11-30",
     "sars": 2,
     "state": "ok"
+   },
+   {
+    "by_band": {
+     "Critical": 6,
+     "High": 0,
+     "Medium": 2
+    },
+    "day": "2026-12-01",
+    "sars": 6,
+    "state": "ok"
    }
   ],
   "kpis": {
-   "new_breaches": 1,
-   "new_cases": 5,
+   "new_breaches": 0,
+   "new_cases": 8,
    "new_cases_opening": false,
-   "sars_to_date": 1047,
+   "sars_to_date": 1053,
    "unassigned": 243,
    "unassigned_change": 0
   },
@@ -515,22 +520,13 @@
      "stage": "Submitted"
     },
     {
-     "count": 1046,
+     "count": 1052,
      "stage": "Acknowledged"
     }
    ]
   }
  },
  "days": [
-  {
-   "alerts": 1500,
-   "day": "2026-11-03",
-   "decided": 5,
-   "opening_load": false,
-   "reason": null,
-   "recovered_on": null,
-   "status": "ok"
-  },
   {
    "alerts": 1500,
    "day": "2026-11-04",
@@ -701,10 +697,29 @@
    "reason": null,
    "recovered_on": null,
    "status": "ok"
+  },
+  {
+   "alerts": 1400,
+   "day": "2026-12-01",
+   "decided": 8,
+   "opening_load": false,
+   "reason": null,
+   "recovered_on": null,
+   "status": "ok"
   }
  ],
  "engineering": {
   "history": [
+   {
+    "days": [
+     "2026-12-01"
+    ],
+    "outcome": "OK",
+    "reason": "",
+    "run": "2026-12-02T05-30-00",
+    "seconds": 1023.1,
+    "slowest_step": "batch"
+   },
    {
     "days": [
      "2026-11-30"
@@ -894,16 +909,6 @@
     "run": "2026-11-05T05-30-06",
     "seconds": 320.2,
     "slowest_step": "batch"
-   },
-   {
-    "days": [
-     "2026-11-03"
-    ],
-    "outcome": "OK",
-    "reason": "",
-    "run": "2026-11-04T05-30-06",
-    "seconds": 351.9,
-    "slowest_step": "batch"
    }
   ],
   "phases": [
@@ -939,14 +944,14 @@
   "pinned": [],
   "queue": {
    "backlog_trend": [
-    2467,
     2477,
     2493,
     2505,
-    2510
+    2510,
+    2518
    ],
-   "breaches_today": 1,
-   "open": 2510,
+   "breaches_today": 0,
+   "open": 2518,
    "qa_open": 1271,
    "sanctions_open": 243,
    "unassigned": 243
@@ -962,11 +967,11 @@
    },
    "feeds": {
     "day_status": "READY",
-    "loaded": 13,
-    "of": 13
+    "loaded": 8,
+    "of": 8
    },
    "runs": {
-    "avg_seconds": 611.0,
+    "avg_seconds": 644.6,
     "clean": 20,
     "of": 20
    }
@@ -1519,27 +1524,27 @@
   ]
  },
  "living_since": "2026-10-15",
- "no_scheme_text": "No planted scheme surfaced today",
+ "no_scheme_text": null,
  "provenance": {
   "authority": "LOCKED",
   "fc10_commit": "207ea017d4293335da1e5bedca2901d421ed33f8",
-  "run_id": "2026-12-01T05-30-00",
+  "run_id": "2026-12-02T05-30-00",
   "titles_from": "fc-08"
  },
- "published_at": "2026-12-01T05:49:15+00:00",
+ "published_at": "2026-12-02T05:49:40+00:00",
  "pulse_note": null,
  "risk": {
-  "critical": 2,
+  "critical": 6,
   "days_known": 20,
   "level": "Normal",
-  "reason": "Critical cases 2 vs a usual 7.8 · SAR referrals 2 vs a usual 49.2",
-  "sars": 2,
-  "usual_critical": 7.85,
-  "usual_sars": 49.25
+  "reason": "Critical cases 6 vs a usual 7.5 · SAR referrals 6 vs a usual 49.1",
+  "sars": 6,
+  "usual_critical": 7.55,
+  "usual_sars": 49.1
  },
  "running": {
-  "as_of": "2026-12-01T05:46:48+00:00",
-  "avg_seconds": 611.0,
+  "as_of": "2026-12-02T05:47:07+00:00",
+  "avg_seconds": 644.6,
   "clean": 20,
   "of": 20
  },
@@ -1553,17 +1558,17 @@
   "honesty": "A simulated bank, run every business morning at 05:30 the way a production monitoring system would be. It catches the laundering planted in it.",
   "of": 20,
   "on_time": 20,
-  "reporting_day": "2026-11-30",
-  "reporting_label": "Monday's activity, processed Tuesday 05:30 UK time",
+  "reporting_day": "2026-12-01",
+  "reporting_label": "Tuesday's activity, processed Wednesday 05:30 UK time",
   "running": true
  },
  "synthetic": true,
  "today": {
-  "critical": 2,
-  "day": "2026-11-30",
+  "critical": 6,
+  "day": "2026-12-01",
   "intake_transactions": 400,
-  "new_cases": 5,
-  "run_seconds": 1004.1,
-  "sars": 2
+  "new_cases": 8,
+  "run_seconds": 1023.1,
+  "sars": 6
  }
 }
