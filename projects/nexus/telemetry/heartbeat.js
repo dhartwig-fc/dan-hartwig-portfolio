@@ -132,6 +132,8 @@
     set("risk-level", rk.level || "");
     $("risk-level").className = "lvl " + (LEVEL_CLASS[rk.level] || "");
     set("risk-reason", rk.reason);
+    var qs = d.queue_statement;
+    set("queue-statement", qs && qs.text ? qs.text : ""); show("queue-statement", !!(qs && qs.text));
     set("risk-new", figure(td.new_cases)); set("risk-critical", figure(td.critical)); set("risk-sars", figure(td.sars));
     var c = d.case_of_day;
     show("case-card", !!c); show("case-none", !c);
