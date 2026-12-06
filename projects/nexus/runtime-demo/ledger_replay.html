@@ -140,7 +140,7 @@ footer { border-top: 1px solid var(--line); padding-top: 12px; font-size: 12px; 
       <div class="card">
         <h2>Queue</h2>
         <p class="sub">Each case's state and owner at this moment. Rows that changed since the previous moment are highlighted.</p>
-        <div class="scroll"><table><thead><tr><th>Rank</th><th>Case</th><th>Band</th><th>State</th><th>Owner</th><th>SLA</th></tr></thead><tbody id="queue"></tbody></table></div>
+        <div class="scroll" tabindex="0" role="region" aria-label="Queue table"><table><thead><tr><th>Rank</th><th>Case</th><th>Band</th><th>State</th><th>Owner</th><th>SLA</th></tr></thead><tbody id="queue"></tbody></table></div>
       </div>
       <div class="card">
         <h2>SAR lifecycle</h2>
@@ -152,7 +152,7 @@ footer { border-top: 1px solid var(--line); padding-top: 12px; font-size: 12px; 
       <div class="card">
         <h2>Events at this moment</h2>
         <p class="sub">The log entries that moved the desk here, newest first.</p>
-        <ul class="feed" id="feed"></ul>
+        <ul class="feed" id="feed" tabindex="0" aria-label="Events at this moment"></ul>
       </div>
       <div class="card">
         <h2>QA oversight</h2>
