@@ -2,7 +2,7 @@
  "also_caught": [],
  "archive": {
   "latest": {
-   "day": "2026-12-03",
+   "day": "2026-12-04",
    "state": "shipped"
   },
   "not_safe": 1
@@ -10,11 +10,6 @@
  "case_of_day": null,
  "dashboard": {
   "backlog": [
-   {
-    "day": "2026-11-06",
-    "new_breaches": 69,
-    "unassigned": 2254
-   },
    {
     "day": "2026-11-09",
     "new_breaches": 291,
@@ -109,19 +104,14 @@
     "day": "2026-12-03",
     "new_breaches": 0,
     "unassigned": 244
+   },
+   {
+    "day": "2026-12-04",
+    "new_breaches": 0,
+    "unassigned": 243
    }
   ],
   "flow": [
-   {
-    "by_band": {
-     "Critical": 5,
-     "High": 0,
-     "Medium": 0
-    },
-    "day": "2026-11-06",
-    "sars": 5,
-    "state": "ok"
-   },
    {
     "by_band": {
      "Critical": 10,
@@ -311,15 +301,25 @@
     "day": "2026-12-03",
     "sars": 4,
     "state": "ok"
+   },
+   {
+    "by_band": {
+     "Critical": 8,
+     "High": 0,
+     "Medium": 0
+    },
+    "day": "2026-12-04",
+    "sars": 9,
+    "state": "ok"
    }
   ],
   "kpis": {
    "new_breaches": 0,
-   "new_cases": 6,
+   "new_cases": 8,
    "new_cases_opening": false,
-   "sars_to_date": 1064,
-   "unassigned": 244,
-   "unassigned_change": 1
+   "sars_to_date": 1073,
+   "unassigned": 243,
+   "unassigned_change": -1
   },
   "notes": {
    "bands": "Case severity and alert severity are separate scales.",
@@ -515,22 +515,13 @@
      "stage": "Submitted"
     },
     {
-     "count": 1063,
+     "count": 1072,
      "stage": "Acknowledged"
     }
    ]
   }
  },
  "days": [
-  {
-   "alerts": 1500,
-   "day": "2026-11-06",
-   "decided": 5,
-   "opening_load": false,
-   "reason": null,
-   "recovered_on": null,
-   "status": "ok"
-  },
   {
    "alerts": 1500,
    "day": "2026-11-09",
@@ -701,10 +692,29 @@
    "reason": null,
    "recovered_on": null,
    "status": "ok"
+  },
+  {
+   "alerts": 1400,
+   "day": "2026-12-04",
+   "decided": 9,
+   "opening_load": false,
+   "reason": null,
+   "recovered_on": null,
+   "status": "ok"
   }
  ],
  "engineering": {
   "history": [
+   {
+    "days": [
+     "2026-12-04"
+    ],
+    "outcome": "OK",
+    "reason": "",
+    "run": "2026-12-07T05-30-00",
+    "seconds": 1245.7,
+    "slowest_step": "batch"
+   },
    {
     "days": [
      "2026-12-03"
@@ -894,16 +904,6 @@
     "run": "2026-11-10T05-30-06",
     "seconds": 340.7,
     "slowest_step": "batch"
-   },
-   {
-    "days": [
-     "2026-11-06"
-    ],
-    "outcome": "OK",
-    "reason": "",
-    "run": "2026-11-09T05-30-07",
-    "seconds": 326.9,
-    "slowest_step": "batch"
    }
   ],
   "phases": [
@@ -942,14 +942,14 @@
     248,
     248,
     248,
-    248,
-    249
+    249,
+    248
    ],
    "breaches_today": 0,
-   "open": 249,
+   "open": 248,
    "qa_open": 1271,
-   "sanctions_open": 244,
-   "unassigned": 244
+   "sanctions_open": 243,
+   "unassigned": 243
   },
   "tiles": {
    "archive": {
@@ -966,7 +966,7 @@
     "of": 8
    },
    "runs": {
-    "avg_seconds": 725.4,
+    "avg_seconds": 771.3,
     "clean": 20,
     "of": 20
    }
@@ -1522,46 +1522,46 @@
  "no_scheme_text": "No planted scheme surfaced today",
  "provenance": {
   "authority": "LOCKED",
-  "fc10_commit": "8f7aefa1250382977d1d128313be28a4fab55129",
-  "run_id": "2026-12-04T05-30-00",
+  "fc10_commit": "6061cb24e7d976dcc8b91d24f376adeddd032935",
+  "run_id": "2026-12-07T05-30-00",
   "titles_from": "fc-08"
  },
- "published_at": "2026-12-04T19:05:08+00:00",
+ "published_at": "2026-12-07T05:53:13+00:00",
  "pulse_note": null,
  "queue_statement": {
   "figures": {
    "analysts": 20,
-   "arrived": 6,
+   "arrived": 8,
    "cap_open_cases_per_analyst": 25,
    "capacity_per_day": 400,
-   "decided": 5,
+   "decided": 9,
    "decisions_per_analyst_per_day": 20,
    "grown_days": 0,
-   "open": 249,
-   "sanctions_open": 244,
+   "open": 248,
+   "sanctions_open": 243,
    "sar_overdue": 0,
    "working": 5
   },
-  "text": "Queue today: 249 cases open, 6 arrived and 5 were decided. 244 of the open cases are sanctions-lane cases which this simulation shows but does not work, so the working queue is 5. No SAR deadline is overdue. The simulated team is 20 analysts deciding up to 20 cases a day each, 400 a day, with a limit of 25 open cases each."
+  "text": "Queue today: 248 cases open, 8 arrived and 9 were decided. 243 of the open cases are sanctions-lane cases which this simulation shows but does not work, so the working queue is 5. No SAR deadline is overdue. The simulated team is 20 analysts deciding up to 20 cases a day each, 400 a day, with a limit of 25 open cases each."
  },
  "risk": {
-  "critical": 5,
+  "critical": 8,
   "days_known": 20,
-  "level": "Normal",
-  "reason": "Critical cases 5 vs a usual 7.6 · SAR referrals 4 vs a usual 6.2",
-  "sars": 4,
-  "usual_critical": 7.6,
+  "level": "Elevated",
+  "reason": "Critical cases 8 vs a usual 7.5 · SAR referrals 9 vs a usual 6.2",
+  "sars": 9,
+  "usual_critical": 7.5,
   "usual_sars": 6.235294117647059
  },
  "running": {
-  "as_of": "2026-12-04T05:49:58+00:00",
-  "avg_seconds": 725.4,
+  "as_of": "2026-12-07T05:50:49+00:00",
+  "avg_seconds": 771.3,
   "clean": 20,
   "of": 20
  },
  "schema": 2,
  "stable": {
-  "as_of": "2026-11-29T06:18:36+00:00",
+  "as_of": "2026-12-06T06:19:14+00:00",
   "reason": null,
   "verdict": "CHANGED"
  },
@@ -1569,17 +1569,17 @@
   "honesty": "A simulated bank, run every business morning at 05:30 the way a production monitoring system would be. It catches the laundering planted in it.",
   "of": 20,
   "on_time": 20,
-  "reporting_day": "2026-12-03",
-  "reporting_label": "Thursday's activity, processed Friday 05:30 UK time",
+  "reporting_day": "2026-12-04",
+  "reporting_label": "Friday's activity, processed Monday 05:30 UK time",
   "running": true
  },
  "synthetic": true,
  "today": {
-  "critical": 5,
-  "day": "2026-12-03",
+  "critical": 8,
+  "day": "2026-12-04",
   "intake_transactions": 400,
-  "new_cases": 6,
-  "run_seconds": 1194.0,
-  "sars": 4
+  "new_cases": 8,
+  "run_seconds": 1245.7,
+  "sars": 9
  }
 }
