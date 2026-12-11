@@ -263,7 +263,7 @@
     var d = JSON.parse(localStorage.getItem("nexus_op_state_v1") || "{}");
     var keys = Object.keys(d || {});
     if (!keys.length) return;
-    var LBL = {New:"Open",Assigned:"Assigned",InProgress:"In progress",PendingQA:"QA review",Cleared:"Cleared",SARFiled:"SAR filed",Escalated:"Escalated"};
+    var LBL = {"New": "New", "Assigned": "Assigned", "InProgress": "In progress", "PendingQA": "QA review", "Cleared": "Cleared", "SARFiled": "SAR referred", "Escalated": "Escalated"};
     var items = keys.map(function(ek){ return ek.replace(/^E-/,"") + " \u2192 " + (LBL[d[ek]] || d[ek]); }).join("  \u00b7  ");
     var el = document.getElementById("opsSession");
     if (el){ el.innerHTML = "\u21bb <b>" + keys.length + "</b> live case update" + (keys.length > 1 ? "s" : "") + " from this session \u2014 " + items; el.style.display = "block"; }
