@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="Fault Lines Issue #4: ghost students, real money. Student-aid refunds, Operation Ghostbusters and the first moment a bank can see the laundering.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ghost students, real money">
+<meta property="og:description" content="Fault Lines Issue #4: where geopolitics meets dirty money.">
+<meta property="og:image" content="https://dhartwig-fc.github.io/dan-hartwig-portfolio/fault-lines/issue-04/cover.png">
+<meta property="og:url" content="https://dhartwig-fc.github.io/dan-hartwig-portfolio/fault-lines/issue-04/">
+<meta name="twitter:card" content="summary_large_image">
+<title>Fault Lines Issue #4</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~66ch) on a deep-sea ground, matching the issue's video; media breaks slightly wider. Deliberately dark-only. */
+:root {
+  color-scheme: dark;
+  --sea: #0b1219;
+  --hull: #111b25;
+  --rule: #22303d;
+  --ink: #eeede9;
+  --ink-2: #b9bcb8;
+  --muted: #858c94;
+  --cargo: #d95926;   /* route / cargo / red flags */
+  --money: #3987e5;   /* money, documents, links */
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --measure: 66ch;
+}
+* { box-sizing: border-box; }
+html { background: var(--sea); }
+body {
+  background: var(--sea);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.125rem;
+  line-height: 1.65;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+a { color: var(--money); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: #6aa6ef; }
+a:focus-visible, video:focus-visible { outline: 2px solid var(--money); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { max-width: 760px; margin: 0 auto; }
+.prose { max-width: var(--measure); margin: 0 auto; }
+
+/* masthead */
+.mast {
+  display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: baseline; justify-content: space-between;
+  padding-block: .9rem 1.1rem; border-bottom: 1px solid var(--rule); margin-bottom: 2.5rem;
+}
+.wordmark { display: flex; align-items: center; gap: 1rem; }
+.wordmark .tag { font-family: var(--mono); font-weight: 400; letter-spacing: .02em; font-size: .78rem; color: var(--muted); border-left: 1px solid var(--rule); padding-left: 1rem; }
+/* Fracture lockup: FAULT over LINES, orange crack between, lower line offset */
+.fl-lock { position: relative; display: inline-flex; flex-direction: column; font-family: 'Archivo Black', 'Arial Black', sans-serif; font-weight: 400;
+           text-transform: uppercase; font-size: 1.35rem; line-height: 1; letter-spacing: .02em; row-gap: .16em; color: var(--ink); }
+.fl-lock .fl-l2 { transform: translate(.07em, .02em); }
+.fl-lock svg { position: absolute; left: -7%; width: 114%; top: calc(50% - 3px); height: 6px; overflow: visible; }
+.wordmark .fl-mono { display: inline-grid; place-items: center; flex: none; width: 3.1rem; height: 3.1rem; border-radius: 50%; border: 2px solid var(--cargo); box-sizing: border-box; font-family: 'Archivo Black', 'Arial Black', sans-serif; font-weight: 400; line-height: 1; color: var(--ink); }
+.wordmark .fl-mono .fl-t, .wordmark .fl-mono .fl-b { grid-area: 1 / 1; font-size: 1.3rem; letter-spacing: -.02em; }
+.wordmark .fl-mono .fl-t { clip-path: polygon(0 0, 100% 0, 100% 46%, 55% 58%, 0 46%); }
+.wordmark .fl-mono .fl-b { transform: translate(.09em, .09em); clip-path: polygon(0 46%, 55% 58%, 100% 46%, 100% 100%, 0 100%); }
+.back { padding-top: 1.1rem; font-family: var(--mono); font-size: .78rem; }
+.back a { color: var(--ink-2); text-decoration: none; }
+.back a:hover, .back a:focus-visible { color: var(--money); }
+.issue-meta { font-family: var(--mono); font-size: .78rem; color: var(--ink-2); display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
+.pill { border: 1px solid var(--cargo); color: var(--cargo); border-radius: 999px; padding: .1rem .6rem; letter-spacing: .04em; }
+
+/* headline */
+.kicker { font-family: var(--mono); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--cargo); }
+h1 {
+  font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 5.2vw, 3.1rem); line-height: 1.06;
+  letter-spacing: -.015em; margin: .5rem 0 1rem; text-wrap: balance;
+}
+h1 em { font-style: normal; color: var(--ink-2); font-weight: 700; }
+.standfirst { color: var(--ink-2); font-size: 1.2rem; margin: 0 0 2rem; }
+
+/* video */
+.video-block { margin: 0 0 2.75rem; }
+.video-frame { position: relative; border-radius: 10px; overflow: hidden; border: 1px solid var(--rule); background: #000; aspect-ratio: 16 / 9; max-width: 100%; }
+.video-frame video { width: 100%; height: 100%; display: block; }
+.replay { font-family: var(--mono); font-size: .78rem; color: var(--money); background: none; border: 1px solid var(--rule); border-radius: 6px; padding: .25rem .6rem; cursor: pointer; }
+.replay:hover { border-color: var(--money); }
+.caption { font-family: var(--mono); font-size: .78rem; color: var(--muted); margin-top: .6rem; display: flex; flex-wrap: wrap; gap: .3rem 1rem; justify-content: space-between; }
+.caption strong { color: var(--ink-2); font-weight: 500; }
+
+/* sections */
+.prose p { margin: 0 0 1.15rem; }
+h2 {
+  font-family: var(--display); font-weight: 700; font-size: 1.45rem; line-height: 1.2; margin: 2.75rem 0 1rem;
+  display: flex; gap: .75rem; align-items: baseline; text-wrap: balance;
+}
+h2 .n { font-family: var(--mono); font-weight: 500; font-size: .85rem; color: var(--cargo); letter-spacing: .06em; }
+.lede { font-size: 1.2rem; }
+.figure { margin: 1.75rem 0; }
+.figure img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--rule); }
+.figure figcaption { font-family: var(--mono); font-size: .78rem; color: var(--muted); margin-top: .55rem; }
+.num { font-family: var(--display); font-weight: 700; white-space: nowrap; }
+
+ol.trail { list-style: none; padding: 0; margin: 1.25rem 0 1.5rem; display: grid; gap: .9rem; counter-reset: step; }
+ol.trail li { display: grid; grid-template-columns: 2.2rem 1fr; gap: .25rem .75rem; counter-increment: step; }
+ol.trail li::before {
+  content: counter(step); font-family: var(--mono); font-size: .85rem; color: var(--money);
+  border: 1px solid var(--money); border-radius: 50%; width: 1.9rem; height: 1.9rem; display: grid; place-items: center; margin-top: .15rem;
+}
+ol.trail b, ol.flags b { font-family: var(--display); font-weight: 700; }
+
+ol.flags { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; gap: 0; counter-reset: flag; }
+ol.flags li { counter-increment: flag; padding: .95rem 0 .95rem 2.6rem; border-top: 1px solid var(--rule); position: relative; min-width: 0; }
+ol.flags li:last-child { border-bottom: 1px solid var(--rule); }
+ol.flags li::before { content: counter(flag, decimal-leading-zero); position: absolute; left: 0; top: 1.1rem; font-family: var(--mono); font-size: .8rem; color: var(--cargo); }
+.note { color: var(--ink-2); font-style: italic; }
+.punch { font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
+
+ul.ai { padding-left: 1.2rem; margin: .5rem 0 1.25rem; }
+ul.ai li { margin-bottom: .55rem; }
+
+/* Nexus demo panel */
+.demo {
+  margin: 1.75rem 0; padding: 1.25rem 1.35rem; background: var(--hull); border: 1px solid var(--rule); border-radius: 10px;
+  display: grid; gap: .9rem;
+}
+.demo .tag { font-family: var(--mono); font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--money); }
+.demo h3 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; margin: 0; }
+.demo p { margin: 0; font-size: 1rem; color: var(--ink-2); }
+.demo .links { display: flex; flex-wrap: wrap; gap: .6rem; }
+.btn {
+  font-family: var(--display); font-weight: 700; font-size: .95rem; text-decoration: none; color: var(--sea);
+  background: var(--money); border-radius: 6px; padding: .55rem .95rem; display: inline-block;
+}
+.btn:hover { color: var(--sea); background: #6aa6ef; }
+.btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--rule); }
+.btn.ghost:hover { border-color: var(--money); color: var(--ink); }
+.demo .fine { font-family: var(--mono); font-size: .74rem; color: var(--muted); }
+
+ul.watch { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .8rem; }
+ul.watch li { padding-left: 1rem; border-left: 2px solid var(--cargo); }
+ul.watch b { font-family: var(--display); font-weight: 700; }
+
+/* footer */
+.sign { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: 1rem; }
+.sources { margin-top: 2.25rem; }
+.sources h4, .where h4 { font-family: var(--mono); font-weight: 500; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 .75rem; }
+.sources ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .45rem; font-size: .95rem; }
+.sources li { min-width: 0; overflow-wrap: anywhere; }
+.sources li span { color: var(--muted); }
+
+.where { margin-top: 2.25rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .75rem; }
+.where h4 { grid-column: 1 / -1; margin: 0; }
+.where div { background: var(--hull); border: 1px solid var(--rule); border-radius: 8px; padding: .85rem 1rem; font-size: .92rem; color: var(--ink-2); }
+.where b { display: block; font-family: var(--display); color: var(--ink); margin-bottom: .2rem; }
+
+@media (max-width: 520px) {
+  body { font-size: 1.05rem; }
+  .standfirst, .lede { font-size: 1.1rem; }
+  ol.flags li { padding-left: 2.2rem; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+.video-msg { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: .6rem 1rem; color: var(--ink-2); font-family: var(--mono); font-size: .75rem; background: rgba(11,18,25,.88); z-index: 2; }
+
+ul.trail2 { list-style: none; padding: 0; margin: .6rem 0 1.4rem; display: grid; gap: .7rem; }
+ul.trail2 li { padding-left: 1rem; border-left: 2px solid var(--money); }
+ul.trail2.heist li { border-left-color: var(--cargo); }
+ul.trail2 b, ul.ctl b { font-family: var(--display); font-weight: 700; }
+ul.ctl { padding-left: 1.2rem; margin: .5rem 0 1.25rem; }
+ul.ctl li { margin-bottom: .6rem; }
+h3.pipe { font-family: var(--display); font-weight: 700; font-size: 1.1rem; margin: 1.5rem 0 .3rem; }
+.credits { font-family: var(--mono); font-size: .74rem; color: var(--muted); margin-top: 1.5rem; line-height: 1.6; }
+
+ul.stats { list-style: none; padding: 0; margin: .8rem 0 1.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .6rem; }
+ul.stats li { background: var(--hull); border: 1px solid var(--rule); border-radius: 10px; padding: .7rem .9rem; }
+ul.stats b { display: block; font-family: var(--display); font-weight: 800; font-size: 1.5rem; color: var(--ink); line-height: 1.1; }
+ul.stats span { font-family: var(--mono); font-size: .74rem; letter-spacing: .04em; color: var(--muted); }
+blockquote.quote { margin: 1rem 0 1.25rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--cargo); font-style: italic; color: var(--ink); }
+blockquote.quote cite { display: block; margin-top: .4rem; font-style: normal; font-family: var(--mono); font-size: .76rem; color: var(--muted); }
+h3.pipe { font-family: var(--display); font-weight: 700; font-size: 1.1rem; margin: 1.5rem 0 .3rem; }
+ul.ctl { padding-left: 1.2rem; margin: .5rem 0 1.25rem; }
+ul.ctl li { margin-bottom: .6rem; }
+ul.ctl b { font-family: var(--display); font-weight: 700; }
+figure.figure svg { width: 100%; height: auto; display: block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="back" aria-label="Back"><a href="../../">← Dan Hartwig · Portfolio</a><span aria-hidden="true"> · </span><a href="../">All issues</a></nav>
+  <header class="mast">
+    <div class="wordmark"><span class="fl-mono" aria-hidden="true"><span class="fl-t">FL</span><span class="fl-b">FL</span></span><span class="fl-lock" role="img" aria-label="Fault Lines"><span class="fl-l1" aria-hidden="true">Fault</span><span class="fl-l2" aria-hidden="true">Lines</span><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,5 27,6.6 51,3.6 74,6.2 100,4.6" fill="none" stroke="#D95926" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></span><span class="tag">Where geopolitics<br>meets dirty money</span></div>
+    <div class="issue-meta"><span>Issue #4 · Tuesday 15 December 2026</span></div>
+  </header>
+
+  <article>
+    <div class="prose">
+      <div class="kicker">Money laundering · Student-aid fraud · US and Kenya</div>
+      <h1>Ghost students, <em>real money</em></h1>
+      <p class="standfirst">A network allegedly enrolled students who did not exist, collected the aid refunds and moved the money from the US to Kenya through mules, crypto and companies. The fraud happened at the colleges. The laundering happened in bank accounts.</p>
+    </div>
+
+    <section class="video-block" aria-label="Video: ghost students, real money">
+      <div class="video-frame">
+        <video id="ghost-students" controls playsinline preload="metadata" poster="poster.jpg">
+          <source src="fault-lines-issue-04.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="caption"><span><strong>The 54-second version:</strong> a student who never existed, the refunds that left the college and the two NEXUS walks that score where they went.</span><span>54 s · captions on screen · AI-generated images · fictional NEXUS case</span></div>
+    </section>
+
+    <div class="prose">
+      <p class="lede">When student aid is paid to a US college, tuition comes off the top and whatever is left is refunded to the student, to live on. It is an ordinary payment, and nobody expects it to be anything else.</p>
+      <p>Now imagine the student does not exist. Someone has used a stolen identity to apply for aid, enrolled a name with no person behind it, and given the college an account for the refund. The college does what it always does. It deducts the fees and sends the rest.</p>
+      <p>The US Department of Justice calls them "ghost students". On 4 December it announced arrests in Kenya of people it says ran exactly this scheme, and then laundered the refunds across two continents.</p>
+      <p>For a bank, the interesting part starts the moment the refund leaves the college. From there on, every step of the alleged scheme ran through accounts.</p>
+
+      <h2><span class="n">01</span>What happened</h2>
+      <p>On 4 December 2026 the Justice Department's Fraud Division <a href="https://www.justice.gov/opa/pr/doj-fraud-division-fbi-efforts-lead-arrests-kenya-fraudsters-tied-ghost-student-fraud-scheme" target="_blank" rel="noopener">announced coordinated enforcement actions in Kenya</a> under Operation Ghostbusters, a nationwide US investigation into student-aid fraud. It worked with the FBI, US Attorney's Offices, Department of Education partners and Kenyan agencies.</p>
+      <ul class="stats">
+        <li><b>$1.8m</b><span>US taxpayer funds allegedly stolen</span></li>
+        <li><b>6</b><span>suspects targeted</span></li>
+        <li><b>5</b><span>arrests (the sixth suspect is still being sought)</span></li>
+        <li><b>30+</b><span>digital devices seized</span></li>
+        <li><b>3</b><span>vehicles seized</span></li>
+        <li><b>$16,000</b><span>cash seized</span></li>
+      </ul>
+      <p>The arrests followed operations in Nairobi, Meru and Maua, run by Kenya's Directorate of Criminal Investigations. FBI staff from the US Embassy in Nairobi supported the takedown. Kenya's Asset Recovery Agency, Revenue Authority and Financial Reporting Centre were among the agencies involved.</p>
+      <p>The people arrested are suspects. Nothing in the release says anyone has been charged in the US or convicted, so every step of the scheme below is "alleged".</p>
+
+      <h2><span class="n">02</span>Follow the money</h2>
+      <p>The release describes the route in one sentence: after the colleges deducted tuition, they remitted the surplus to accounts linked to the suspects, and from there the money allegedly went through mule accounts, into cryptocurrency, through companies in Kenya and the US and into vehicles, land and other property.</p>
+      <p>Read it as two halves. The first half is a fraud on the colleges and the aid programme, and no bank sees it happen. The second half is laundering, and every step of it moves through an account, a crypto conversion or a company.</p>
+      <figure class="figure">
+        <svg viewBox="0 0 760 708" role="img" aria-label="From the refund on, every step runs through accounts" font-family="var(--display)" font-size="13">
+          <defs><marker id="fl4-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>
+          <text x="24" y="30" font-size="15" font-weight="700" fill="var(--ink)">From the refund on, every step runs through accounts</text>
+          <rect x="24" y="52" width="712" height="232" rx="8" fill="var(--hull)" stroke="var(--rule)" stroke-width="1"/>
+          <text x="40" y="92" font-weight="700" fill="var(--ink)">At the college</text>
+          <text x="40" y="110" font-size="11.5" fill="var(--ink-2)">outside any bank's view</text>
+          <rect x="24" y="308" width="712" height="376" rx="8" fill="none" stroke="var(--rule)" stroke-width="1"/>
+          <text x="40" y="348" font-weight="700" fill="var(--ink)">In bank accounts</text>
+          <text x="40" y="366" font-size="11.5" fill="var(--ink-2)">where a bank can see it</text>
+          <g fill="none" stroke="var(--muted)" stroke-width="1.25"><path d="M420 124V140" marker-end="url(#fl4-arrow)"/><path d="M420 196V212" marker-end="url(#fl4-arrow)"/><path d="M420 268V324" marker-end="url(#fl4-arrow)"/><path d="M420 380V396" marker-end="url(#fl4-arrow)"/><path d="M420 452V468" marker-end="url(#fl4-arrow)"/><path d="M420 524V540" marker-end="url(#fl4-arrow)"/><path d="M420 596V612" marker-end="url(#fl4-arrow)"/></g>
+          <g fill="none" stroke="var(--muted)" stroke-width="1.25"><rect x="240" y="68" width="360" height="56" rx="8"/><rect x="240" y="140" width="360" height="56" rx="8"/><rect x="240" y="212" width="360" height="56" rx="8"/><rect x="240" y="396" width="360" height="56" rx="8"/><rect x="240" y="468" width="360" height="56" rx="8"/><rect x="240" y="540" width="360" height="56" rx="8"/><rect x="240" y="612" width="360" height="56" rx="8"/></g>
+          <rect x="240" y="324" width="360" height="56" rx="8" fill="var(--cargo)" fill-opacity="0.14" stroke="var(--cargo)" stroke-width="2"/>
+          <g text-anchor="middle">
+            <text x="420" y="92" font-weight="700" fill="var(--ink)">A stolen US identity</text>
+            <text x="420" y="108" font-size="11.5" fill="var(--ink-2)">used to apply for federal student aid</text>
+            <text x="420" y="164" font-weight="700" fill="var(--ink)">A ghost student enrolled</text>
+            <text x="420" y="180" font-size="11.5" fill="var(--ink-2)">a name at a college with no real person behind it</text>
+            <text x="420" y="236" font-weight="700" fill="var(--ink)">The college deducts tuition</text>
+            <text x="420" y="252" font-size="11.5" fill="var(--ink-2)">and refunds the surplus to a designated account</text>
+            <text x="420" y="348" font-weight="700" fill="var(--ink)">The refund lands in an account</text>
+            <text x="420" y="364" font-size="11.5" fill="var(--ink)">linked to the suspects: the first point a bank sees</text>
+            <text x="420" y="420" font-weight="700" fill="var(--ink)">Money-mule accounts</text>
+            <text x="420" y="436" font-size="11.5" fill="var(--ink-2)">foreign actors and US-based mules, Kenyans among them</text>
+            <text x="420" y="492" font-weight="700" fill="var(--ink)">Converted to cryptocurrency</text>
+            <text x="420" y="508" font-size="11.5" fill="var(--ink-2)">after passing through the mule accounts</text>
+            <text x="420" y="564" font-weight="700" fill="var(--ink)">Companies in Kenya and the US</text>
+            <text x="420" y="580" font-size="11.5" fill="var(--ink-2)">incorporated companies move the money on</text>
+            <text x="420" y="636" font-weight="700" fill="var(--ink)">Vehicles, land and other property</text>
+            <text x="420" y="652" font-size="11.5" fill="var(--ink-2)">where the proceeds were allegedly invested</text>
+          </g>
+        </svg>
+        <figcaption>The highlighted box is where the two halves meet: a college refund paid into an account that does not belong to the student it was meant for.</figcaption>
+      </figure>
+
+      <h2><span class="n">03</span>The first moment a bank sees it</h2>
+      <p>The colleges did nothing unusual. They received aid, took their fees and refunded the rest, as they would for any student. The fraud was in who the student was, and a college is not a bank: it is not looking at where the refund goes next.</p>
+      <p>The bank that receives the refund is. To that bank it is a credit from a college into a personal account. On its own that is unremarkable. What makes it worth a second look is the account around it: whose name is on it, whether that person could be a student at that college, and what happens to the money once it arrives.</p>
+      <p>In this case, the release says, it did not stay. It went to mule accounts, then into cryptocurrency, then through companies in two countries. Each move puts more distance between the money and the identity it was stolen with.</p>
+      <p>That is why the useful question for a financial crime team is not "is this student real?", which the bank cannot answer. It is "why is this account receiving aid refunds and passing them straight on?", which it can.</p>
+
+      <h2><span class="n">04</span>Red flags you can use</h2>
+      <h3 class="pipe">In the account</h3>
+      <ol class="flags">
+        <li>Student-aid or college refund credits paid into an account whose holder does not fit a student at that college.</li>
+        <li>One account receiving refunds from several colleges, or refunds meant for several different students.</li>
+        <li>Refunds forwarded on within days, leaving little or nothing in the account.</li>
+        <li>Money moving from a newly opened personal account straight to a crypto exchange or wallet.</li>
+        <li>Several personal accounts that receive refunds and all pay the same onward account.</li>
+      </ol>
+      <h3 class="pipe">Behind the account</h3>
+      <ol class="flags">
+        <li>Account holders who look recruited: little history, no visible income, activity that starts when the refunds start.</li>
+        <li>Onward payments to companies with no trading reason to receive student money, especially across borders.</li>
+        <li>Companies newly formed in another country that receive funds from mule-like personal accounts.</li>
+        <li>Proceeds that end in vehicles, land or property bought by people with no matching income.</li>
+      </ol>
+      <p class="punch">The first list is what transaction monitoring sees. The second needs customer and company data, and it is where a pass-through account becomes a network.</p>
+
+      <h2><span class="n">05</span>What compliance looks like</h2>
+      <p>A bank meets this scheme as the account provider for the people who receive and move the refunds, so the controls run on the receiving side.</p>
+      <ul class="ctl">
+        <li><b>Know what a refund looks like.</b> An education refund comes from a recognisable payer. Tag refunds, so a model can ask whether this customer should be receiving them at all.</li>
+        <li><b>Watch the pass-through, not the amount.</b> A mule account is rarely large. What gives it away is money in and straight out, from a source that does not fit the customer.</li>
+        <li><b>Treat the move to crypto as a step in a chain.</b> A refund converted to crypto within days is a different event from a customer buying crypto with their salary. Read it with what came in before it.</li>
+        <li><b>Join up the accounts.</b> One mule looks like a careless customer. Several accounts paying the same onward party, or the same companies, are a network and should be reviewed as one.</li>
+        <li><b>Report what you find.</b> A suspicious activity report that names the onward accounts and companies is the trail investigators need when a case crosses two countries.</li>
+      </ul>
+      <p>The first two controls are standard transaction monitoring. The last three need the bank to see accounts as connected, which is where most of the value in this case sits.</p>
+
+      <h2><span class="n">06</span>Watchlist</h2>
+      <ul class="watch">
+        <li><b>The sixth suspect.</b> The release says efforts to make that arrest are ongoing.</li>
+        <li><b>More Ghostbusters cases.</b> It calls the operation a nationwide investigation into a large-scale scheme. Kenya is one strand. Watch for US charges and other countries.</li>
+        <li><b>Asset recovery in Kenya.</b> Kenya's Asset Recovery Agency and Financial Reporting Centre were part of the operation, and the scheme allegedly ended in vehicles and land. Watch for forfeiture.</li>
+        <li><b>The fraud push.</b> The Justice Department created its Fraud Division on 7 April and says it will keep working with partners at home and abroad. Expect more cases that pair a programme fraud with the laundering behind it.</li>
+      </ul>
+
+      <aside class="demo" aria-label="NEXUS demo">
+        <div class="tag">See it working</div>
+        <h3>How NEXUS scores the laundering half</h3>
+        <p>In NEXUS, my financial crime intelligence platform, the laundering half of this case maps to two typologies: BA003 Mule Accounts and BA008 Layering. The weekly regulatory scan picked up the Justice Department release and matched it to both, and the match was approved on 11 December.</p>
+        <p>BA003 scores an account on four things: how much of what comes in goes straight out, how new the account is, activity against declared income and how many other accounts it links to. <a href="https://dhartwig-fc.github.io/dan-hartwig-portfolio/projects/nexus/knowledge-centre/knowledge/BA003.html#how-this-pattern-looks" target="_blank" rel="noopener">See it work through a sample account, step by step</a> (synthetic data).</p>
+        <p>BA008 scores a chain on four things: how many hops it takes, what share of its intermediaries are opaque, how many secrecy-jurisdiction hops it makes and how many pieces the value is split into. <a href="https://dhartwig-fc.github.io/dan-hartwig-portfolio/projects/nexus/knowledge-centre/knowledge/BA008.html#how-this-pattern-looks" target="_blank" rel="noopener">See its sample walk</a> (synthetic data).</p>
+        <p>Both run on one fictional case in the NEXUS investigator console. Perpetua Hobbleworth's new account takes six student-aid refunds from three colleges and passes almost all of it to six mule accounts, and the money runs on through an exchange and five companies to a land purchase and a vehicle. BA003 scores her 90 and BA008 85, both Critical.</p>
+        <div class="links">
+          <a class="btn" href="https://dhartwig-fc.github.io/dan-hartwig-portfolio/projects/nexus/runtime-demo/console.html#walk-ba003" target="_blank" rel="noopener">Open the mule-account walk</a>
+          <a class="btn" href="https://dhartwig-fc.github.io/dan-hartwig-portfolio/projects/nexus/runtime-demo/console.html#walk-ba008" target="_blank" rel="noopener">Open the layering walk</a>
+        </div>
+        <p>What NEXUS does not do is the first half: stolen identities and ghost enrolments at the colleges. That is a fraud on the aid programme, not a pattern a bank monitors, so it has no typology. <a href="https://dhartwig-fc.github.io/dan-hartwig-portfolio/projects/nexus/threat-intel/scan.html" target="_blank" rel="noopener">The weekly scan</a> shows how NEXUS reads each regulator's releases and where they land.</p>
+        <div class="fine">All NEXUS data is synthetic demonstration data. Perpetua Hobbleworth and every party in her case are fictional characters. No real people, businesses or cases.</div>
+      </aside>
+
+      <p class="sign"><em>Fault Lines uses public sources only and is not legal advice. If this was useful, forward it to a colleague in compliance, payments or retail banking.</em> Dan Hartwig</p>
+
+      <section class="sources" aria-label="Sources">
+        <h4>Sources</h4>
+        <ul>
+          <li><a href="https://www.justice.gov/opa/pr/doj-fraud-division-fbi-efforts-lead-arrests-kenya-fraudsters-tied-ghost-student-fraud-scheme" target="_blank" rel="noopener">DOJ Fraud Division, FBI Efforts Lead to Arrests in Kenya of Fraudsters Tied to "Ghost Student" Fraud Scheme</a> <span>· US Department of Justice, Office of Public Affairs, 4 Dec 2026. Every figure and fact above comes from this release.</span></li>
+          <li><a href="https://dhartwig-fc.github.io/dan-hartwig-portfolio/projects/nexus/knowledge-centre/knowledge/BA003.html" target="_blank" rel="noopener">BA003 Mule Accounts</a> and <a href="https://dhartwig-fc.github.io/dan-hartwig-portfolio/projects/nexus/knowledge-centre/knowledge/BA008.html" target="_blank" rel="noopener">BA008 Layering</a> <span>· NEXUS knowledge centre: the typologies and their worked walks on synthetic data</span></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+</div>
+</body>
+</html>
