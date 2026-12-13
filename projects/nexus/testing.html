@@ -106,7 +106,7 @@ td.ok{color:var(--green);font-weight:700}
   <section class="section">
     <div class="kpis">
       <div class="kpi"><b>67%</b><span>of the calendar used (day 56 of about 84)</span></div>
-      <div class="kpi"><b class="g">284 / 324</b><span>defects closed. 166 closed since 7 November and 51 new ones registered: 40 open, 1 of them P1</span></div>
+      <div class="kpi"><b class="g">284 / 324</b><span>defects closed: 40 open, 1 of them P1</span></div>
       <div class="kpi"><b class="g">20,590</b><span>tests collected, up from 6,377 when the phase began; 16,626 pass, 0 fail</span></div>
     </div>
   </section>
@@ -119,7 +119,7 @@ td.ok{color:var(--green);font-weight:700}
       <div class="ph due"><div class="nm">1 · Analytics validation<small>from week 2</small></div><div class="pct">In its window</div></div>
       <div class="ph due"><div class="nm">2 · GUI testing<small>planned weeks 3–7</small></div><div class="pct">Past its window</div></div>
       <div class="ph due"><div class="nm">3 · Daily runs and operations<small>planned weeks 2–9</small></div><div class="pct">In its window</div></div>
-      <div class="ph done"><div class="nm">4 · Reporting interfaces<small>planned weeks 5–9</small></div><div class="pct">Ahead of its window</div></div>
+      <div class="ph due"><div class="nm">4 · Reporting interfaces<small>planned weeks 5–9</small></div><div class="pct">In its window</div></div>
       <div class="ph due"><div class="nm">5 · Scale, resilience, sign-off<small>planned weeks 8–12</small></div><div class="pct">In its window</div></div>
     </div>
     <div class="legend">
@@ -134,10 +134,10 @@ td.ok{color:var(--green);font-weight:700}
     <div class="tbl"><table>
       <tr><th>Phase</th><th>Exit criterion</th><th>Done</th><th>Still needed</th></tr>
       <tr><td>0 · Strategy</td><td>A signed-off strategy and defect register</td><td>Risk inventory and strategy. A regression pin on a 9,889-entity estate. Register triaged and signed off.</td><td class="ok">Met</td></tr>
-      <tr><td>1 · Analytics</td><td>Recall and precision curves per typology, an entity-resolution F1 score, evidenced thresholds</td><td>A realistic test estate with 15 doctrine-based expected-outcome sheets signed off. Pass rule: recall of at least 0.95 on each typology's own hold-out. All 58 typology engines package-tested, and mutation-tested to show the tests catch planted faults.</td><td>Run the first measurement round. Measure entity-resolution F1. Derive thresholds from the curves. Calibrate the macro score weights.</td></tr>
-      <tr><td>2 · GUI</td><td>The suite runs and every priority journey passes</td><td>Browser-journey tests run locally and nightly, including the operations pages. Visual regression baselines. Persona walks. Two console error sweeps. The console measured at 10,000 queue rows.</td><td>The remaining priority journeys. The accessibility audit and its keyboard findings.</td></tr>
-      <tr><td>3 · Daily runs</td><td>At least 95% of runs unattended, every fault recovered, the queue balances</td><td>The living estate runs every weekday at 05:30: 21 of 21 scheduled runs OK since 16 October. The 20-day soak window closed on 12 November with all 20 runs OK. Fault-drill tests exist.</td><td>Write the soak report. A second living estate with planted faults. Four clean drift Sundays, a runbook and a capacity model.</td></tr>
-      <tr><td>4 · Reporting</td><td>Every published number traced and reconciled</td><td>The published surfaces audited, 59 defect classes registered. Three fix packages landed and live. Reconciliation tests on the operations figures.</td><td>A definitions catalogue. Walkthroughs as analyst, supervisor, MLRO and regulator.</td></tr>
+      <tr><td>1 · Analytics</td><td>Recall and precision curves per typology, an entity-resolution F1 score, evidenced thresholds</td><td>A realistic test estate with 15 doctrine-based expected-outcome sheets signed off. Pass rule: recall of at least 0.95 on each typology's own hold-out. All 58 typology engines package-tested, and mutation-tested to show the tests catch planted faults. First measurement round run (9 December, landed 10 December); entity-resolution precision and recall measured.</td><td>The owner&rsquo;s decisions on round 1. Per-typology pass rules. Thresholds derived from the curves. Calibration of the macro score weights.</td></tr>
+      <tr><td>2 · GUI</td><td>The suite runs and every priority journey passes</td><td>Browser-journey tests run locally and nightly, including the operations pages. Visual regression baselines. Persona walks. Two console error sweeps. The console measured at 10,000 queue rows. Keyboard access fixed on the console and operations pages (5 to 6 December).</td><td>The remaining priority journeys. The accessibility audit (one colour-contrast finding open).</td></tr>
+      <tr><td>3 · Daily runs</td><td>At least 95% of runs unattended, every fault recovered, the queue balances</td><td>The living estate runs every weekday at 05:30: 43 of 43 scheduled runs OK through 11 December. The 20-day soak window closed on 12 November with all 20 runs OK. Fault-drill tests exist. A runbook and a capacity model are written.</td><td>Write the soak report. A capacity model that balances the officer queue. A second living estate (living-02) with planted faults. Four clean drift Sundays.</td></tr>
+      <tr><td>4 · Reporting</td><td>Every published number traced and reconciled</td><td>The published surfaces audited, 59 defect classes registered. Three fix packages landed and live. Reconciliation tests on the operations figures. A definitions catalogue.</td><td>Walkthroughs as analyst, supervisor, MLRO and regulator.</td></tr>
       <tr><td>5 · Sign-off</td><td>A go / no-go for a production-like pilot</td><td>A restore drill. A review of the publish boundary. A first draft of the test summary report. The alert table built at 10× (night 26, landed 8 November), showing where it scales badly.</td><td>A 100× estate. Finish the test summary report. A go / no-go.</td></tr>
     </table></div>
   </section>
@@ -147,9 +147,9 @@ td.ok{color:var(--green);font-weight:700}
     <div class="chain">
       <div class="row"><div class="rt">Eight combined landings<small>Landed on main from 12 to 15 November: publishing, adapters, the batch with SAN010, the operations group, SAN010's worked walk, entity resolution, night 33 and the specification and operating-model documents. The suite grew, with 0 failing.</small></div><span class="pill built">Landed</span></div>
       <div class="row"><div class="rt">A new typology, SAN010<small>SAN010 Remote IT Worker Revenue joined the library on 14 November. Doctrine is authored for all 58 typologies, and its engine is package-tested like the other 57. Its Knowledge Centre page carries a worked walk.</small></div><span class="pill built">Live</span></div>
-      <div class="row"><div class="rt">Defects closed<small>166 defects closed and 51 registered (D262 to D312) since 7 November. 46 stay open: 1 P1, 20 P2 and 25 P3. Each ruling is recorded.</small></div><span class="pill built">Landed</span></div>
+      <div class="row"><div class="rt">Defects closed<small>Defects closed and registered since 7 November; 40 stay open: 1 P1, 12 P2 and 27 P3. Each ruling is recorded.</small></div><span class="pill built">Landed</span></div>
       <div class="row"><div class="rt">Night 26 landed<small>The screening-threshold sweep, the SAR register replay, the alert table at up to 10×, the second console error sweep, the secrets review and the second mutation round landed on 8 November.</small></div><span class="pill built">Landed</span></div>
-      <div class="row"><div class="rt">Public pages republished<small>The console, the ops dashboard, Operations MI, the five investigation cases and the explorer were republished from main on 15 November.</small></div><span class="pill built">Live</span></div>
+      <div class="row"><div class="rt">Public pages republished<small>The console, the ops dashboard, Operations MI, the five investigation cases and the explorer were republished from main on 15 November (the investigation cases and explorer were retired on 20 November).</small></div><span class="pill built">Published</span></div>
       <div class="row"><div class="rt">Living estate soak<small>The 20-day window closed on 12 November: 20 of 20 scheduled weekday runs OK. Its report is still to write.</small></div><span class="pill built">20 of 20</span></div>
     </div>
   </section>

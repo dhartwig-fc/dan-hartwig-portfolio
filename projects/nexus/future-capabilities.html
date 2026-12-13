@@ -156,8 +156,8 @@ figcaption b{color:var(--purple)}
       Detection knows the <b>methods</b>; threat intelligence knows <b>what's happening now</b>. This layer pins
       intelligence to the typology library. Its architecture is the point: a <b>curated, governed core</b> that's
       deterministic. <b>Slice 1 built the governed core; slice 2 put live regulator feeds on a weekly schedule</b>,
-      running as operations outside the hermetic core and entering it only through a person's decision. The return
-      path — new indicators flowing back into detection to close the loop — is the direction.
+      running as operations outside the hermetic core and entering it only through a person's decision. The proposal
+      path is built and has completed once: the DPRK IT-worker pattern became a proposal, then doctrine, then an engine, live on 13 November as SAN010; a second proposal opened on 20 November. New indicators flowing back into detection automatically, to close the loop, is still the direction.
     </p>
 
     <div class="callout p">
@@ -167,12 +167,12 @@ figcaption b{color:var(--purple)}
 
     <div class="callout p">
       <div class="ct">Live — slice 2</div>
-      <p>The feeds now run. Every Friday a scheduled job reads the <b>OFSI</b>, <b>FinCEN</b> and <b>OFAC</b> publication listings and pins each new document. A triage agent decides which items matter, each verdict carrying a quote it found in the pinned document; slice 1's extractor then turns the relevant ones into advisory records, at most three a run, under a US$5 spending ceiling. <b>Nothing enters the governed record on its own</b>: a person accepts, drops or defers every item, and acceptance re-checks every citation against the pinned page. A listing whose layout changes is refused, never read as "nothing new". Triage, scored on 60 back-catalogue items over three repeats: <b>recall 0.93–0.96, precision 0.96–1.00</b>, with OFAC the weak source at 0.67. Since then the sweep has widened to <b>twelve sources</b> — adding OTSI, the FCA, the NCA, the EU Council, the EBA, AMLA, the Wolfsberg Group and (on 6 November) the FBI&rsquo;s IC3 announcements and national press releases, with FATF read by hand because its site blocks automated fetching — live advisories have been accepted into the record, and the 30 October run produced the <b>first approved emergent pattern</b>, DPRK IT-worker facilitation. <a href="threat-intel/scan.html" style="color:var(--blue)">See the scan page →</a></p>
+      <p>The feeds now run. Every Friday a scheduled job reads the <b>OFSI</b>, <b>FinCEN</b> and <b>OFAC</b> publication listings and pins each new document. A triage agent decides which items matter, each verdict carrying a quote it found in the pinned document; slice 1's extractor then turns the relevant ones into advisory records, at most six a run, under a fixed spending ceiling. <b>Nothing enters the governed record on its own</b>: a person accepts, drops or defers every item, and acceptance re-checks every citation against the pinned page. A listing whose layout changes is refused, never read as "nothing new". Triage, scored on 60 back-catalogue items over three repeats: <b>recall 0.93–0.96, precision 0.96–1.00</b>, with OFAC the weak source at 0.67. Since then the sweep has widened to <b>thirteen sources</b> — adding OTSI, the FCA, the NCA, the EBA, AMLA, the Wolfsberg Group, the EU Official Journal, US DOJ national releases and (on 6 November) the FBI&rsquo;s IC3 announcements and national press releases, with FATF read by hand because its site blocks automated fetching; the EU Council was dropped on 20 November because it sits behind a bot check — live advisories have been accepted into the record, and the 30 October run produced the <b>first approved emergent pattern</b>, DPRK IT-worker facilitation. <a href="threat-intel/scan.html" style="color:var(--blue)">See the scan page →</a></p>
     </div>
 
     <div class="subh">Four pieces</div>
     <div class="pieces">
-      <div class="piece"><div class="pn">01 · anchored on the library</div><h4>Advisory overlay</h4><p><b>Built.</b> <b>20</b> advisories extracted and merged, each typology grounded on a page number and a verbatim quote from the pinned document.</p><span class="seam">Live · twelve sources, weekly · FATF read by hand</span></div>
+      <div class="piece"><div class="pn">01 · anchored on the library</div><h4>Advisory overlay</h4><p><b>Built.</b> The <b>20</b>-advisory evaluation set, plus every advisory accepted from the weekly sweep since, extracted and merged, each typology grounded on a page number and a verbatim quote from the pinned document.</p><span class="seam">Live · thirteen sources, weekly · FATF read by hand</span></div>
       <div class="piece"><div class="pn">02 · anchored on the substrate</div><h4>Threat-actor &amp; entity intel</h4><p><b>Built.</b> A governed register resolves named actors by <b>exact match only</b> — a near-miss is only ever a labelled suggestion, never a match. The <code>entity_key</code> seam to the platform's resolved entities is open on purpose: synthetic data has no real party to link to.</p><span class="seam">Seam · watchlist &amp; adverse-media feeds</span></div>
       <div class="piece"><div class="pn">03 · anchored detection ↔ doctrine</div><h4>Emergent-typology loop</h4><p><b>Built.</b> The extraction and reviewer agents can both name a typology outside the library, grounded on quotes like any other and marked emergent; the owner decides an emergent candidate at the same review gate as any other link — <b>candidates, not automatic doctrine</b>, and an undecided one reaches no digest.</p><span class="seam">Internal · no feed required</span></div>
       <div class="piece"><div class="pn">04 · anchored on the queues</div><h4>Intel digest</h4><p><b>Built.</b> A specialism-routed briefing, cut per desk from the pinned decision log — the routing table has <b>7</b> desks, the sanctions desk gets shadow-fleet advisories, the trade desk gets TBML updates. Cut on demand; not yet delivered to a desk.</p><span class="seam">Routed · per specialist queue</span></div>
@@ -180,11 +180,11 @@ figcaption b{color:var(--purple)}
 
     <div class="callout p">
       <div class="ct">The architecture — "curated core, live seams"</div>
-      <p>The governed content is <b>committed and byte-identical to rebuild</b>. The regulator-bulletin adapters are now built as <b>runtime operations outside the core</b>, like the live Neo4j service: they fetch only from named hosts, pin what they read, and hand results to the core only through the acceptance step. Watchlist and adverse-media feeds are still seams, and the return path into detection is the direction, not yet built.</p>
+      <p>The governed content is <b>committed and byte-identical to rebuild</b>. The regulator-bulletin adapters are now built as <b>runtime operations outside the core</b>, like the live Neo4j service: they fetch only from named hosts, pin what they read, and hand results to the core only through the acceptance step. Watchlist and adverse-media feeds are still seams, and the proposal path is built and has completed once (the DPRK IT-worker pattern became SAN010, live on 13 November; a second proposal opened on 20 November), while the automatic return of new indicators into detection is still the direction.</p>
     </div>
 
     <figure>
-      <svg viewBox="0 0 820 220" role="img" aria-label="The closed loop: detection surfaces patterns into doctrine and threat intelligence enriches it, fed by live regulator feeds since slice 2; new indicators flowing from doctrine back into detection are the direction.">
+      <svg viewBox="0 0 820 220" role="img" aria-label="The closed loop: detection surfaces patterns into doctrine and threat intelligence enriches it, fed by live regulator feeds since slice 2; new indicators flowing automatically from doctrine back into detection are the direction.">
         <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#7c88a8"/></marker></defs>
         <!-- nodes -->
         <rect x="40" y="86" width="170" height="52" rx="12" fill="rgba(56,189,248,.12)" stroke="#38bdf8" stroke-width="1.5"/>
@@ -212,7 +212,7 @@ figcaption b{color:var(--purple)}
         <path d="M210 100 Q267 64 324 100" stroke="#7c88a8" stroke-width="1.5" fill="none" marker-end="url(#ar)"/>
         <text x="268" y="66" text-anchor="middle" fill="#7fbfe6" font-size="10" font-family="ui-monospace,Menlo,monospace">surfaces patterns</text>
       </svg>
-      <figcaption>The loop this track builds toward — slice 1 is its governed threat-intel core and slice 2 its live feeds; the dashed return path is direction: detection surfaces candidate patterns into doctrine; <b>threat intel and live feeds enrich doctrine</b>; new indicators flow back into detection. The typology taxonomy is the spine every piece pins to.</figcaption>
+      <figcaption>The loop this track builds toward — slice 1 is its governed threat-intel core and slice 2 its live feeds; the dashed return path is direction: detection surfaces candidate patterns into doctrine, and that proposal path has completed once (SAN010); <b>threat intel and live feeds enrich doctrine</b>; new indicators flow back into detection automatically, which is not yet built. The typology taxonomy is the spine every piece pins to.</figcaption>
     </figure>
   </div>
 
