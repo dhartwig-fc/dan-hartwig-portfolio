@@ -98,11 +98,13 @@ table.mx .neg{color:#c9b6a0}
     console and the regulators' advisories checked against the typologies. The full delivery record, wave by wave, is in the
     <a href="stage-catalogue.html" style="color:var(--blue)">stage catalogue</a>.
   </p>
-  <div class="updated">Updated <b>13 December 2026</b> · Beta v2.3 · 16,626 tests passed, 0 failed, CI-gated</div>
+  <div class="updated">Updated <b>14 December 2026</b> · Beta v2.3 · 16,680 tests passed, 0 failed, CI-gated</div>
 
   <section class="section" id="since-v2-3">
     <h2>Since Beta v2.3</h2>
     <div class="ladder">
+
+      <div class="step"><div class="n">✦</div><div class="bt">Late feeds are re-delivered, and the batch figures name their runs<small>A bank re-sends a feed that missed its day, and NEXUS now loads it: a delivery withheld on a partial day arrives on a later day as a late file and is loaded for the day it belongs to, where before that day&rsquo;s data for the feed was lost and nothing reported it. Rows held back while a feed was missing are released on the day it recovers, not the next business day. The daily run checks free disk space before every day it catches up, not once at the start, and reads the analytics toolkits from copies fixed at the versions it was built against. The <a href="runtime-demo/ops_mi.html" style="color:var(--blue)">operations MI</a> batch view now says its figures are quoted from three test runs, and tags each figure with the run and commit it comes from. The <a href="runtime-demo/risk_report.html" style="color:var(--blue)">operational-risk report</a> has dropped the limit that warned of feeds never re-delivered. Each fix came with a test that was seen to fail first. No demo score, band or rank moved. All data is synthetic. Landed on 14 December.</small></div><span class="pill built">Live</span></div>
 
       <div class="step"><div class="n">✦</div><div class="bt">A ghost-student fraud case in the console<small>The <a href="runtime-demo/console.html" style="color:var(--blue)">investigator console</a> carries a sixth worked case: Perpetua Hobbleworth, whose account receives student-aid refunds from three colleges and forwards 96% of them within days, in eight payments to six mule accounts. From there the money runs through a crypto exchange and three nominee companies. Two walks show it step by step: <a href="runtime-demo/console.html#walk-ba003" style="color:var(--blue)">mule accounts</a> and <a href="runtime-demo/console.html#walk-ba008" style="color:var(--blue)">layering</a>. The published advisory behind the pattern now corroborates both typologies in the <a href="knowledge-centre/index.html" style="color:var(--blue)">Knowledge Centre</a>. No other case&rsquo;s score, band or rank moved. Every person, college and company is invented, and all data is synthetic. Published on 13 December.</small></div><span class="pill built">Live</span></div>
 
@@ -122,7 +124,7 @@ table.mx .neg{color:#c9b6a0}
 
       <div class="step"><div class="n">✦</div><div class="bt">The workspace recommends what the governed rule recommends<small>In the <a href="runtime-demo/console.html" style="color:var(--blue)">investigator console</a>, the Decision panel&rsquo;s recommendation is now the answer of the same governed disposition rule that the case files, the copilot and the risk report use, instead of a label drawn from the band alone. The five public cases keep their headline: Escalate on four, Investigate on Deltaforge Metals. <a href="runtime-demo/console.html#copilot-crans" style="color:var(--blue)">Crans Resources</a>, a Critical case, now reads Escalate in its copilot, not Investigate. No score, band or rank moved. All data is synthetic. Landed with Beta v2.3.</small></div><span class="pill built">Live</span></div>
 
-      <div class="step next"><div class="n">◆</div><div class="bt">A test phase before the next features<small>From 19 October new features are frozen for about twelve weeks while the platform is tested in six phases. Agents run test packages every night against a fixed baseline, and each new test is seen to fail before it is trusted: the suite has grown from 6,377 tests to 20,590, all 58 typology engines are package-tested, and 284 of 324 registered defects are closed. The expected outcomes for the realistic test estate are written from the typology doctrine, never from the code, and signed off typology by typology. At day 56 of about 84 &mdash; <a href="testing.html" style="color:var(--blue)">status by phase</a>.</small></div><span class="pill next">In progress</span></div>
+      <div class="step next"><div class="n">◆</div><div class="bt">A test phase before the next features<small>From 19 October new features are frozen for about twelve weeks while the platform is tested in six phases. Agents run test packages every night against a fixed baseline, and each new test is seen to fail before it is trusted: the suite has grown from 6,377 tests to 20,640, all 58 typology engines are package-tested, and 284 of 324 registered defects are closed. The expected outcomes for the realistic test estate are written from the typology doctrine, never from the code, and signed off typology by typology. At day 57 of about 84 &mdash; <a href="testing.html" style="color:var(--blue)">status by phase</a>.</small></div><span class="pill next">In progress</span></div>
 
     </div>
   </section>
@@ -178,7 +180,7 @@ table.mx .neg{color:#c9b6a0}
   </section>
 
   <div class="foot">
-    NEXUS · Beta v2.3 release notes · updated 2026-12-13 —
+    NEXUS · Beta v2.3 release notes · updated 2026-12-14 —
     <a href="stage-catalogue.html">stage catalogue →</a> · <a href="platform-roadmap.html">roadmap →</a>
   </div>
 
