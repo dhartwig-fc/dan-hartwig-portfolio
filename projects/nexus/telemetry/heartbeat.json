@@ -2,24 +2,14 @@
  "also_caught": [],
  "archive": {
   "latest": {
-   "day": "2026-12-10",
+   "day": "2026-12-11",
    "state": "shipped"
   },
   "not_safe": 1
  },
- "case_of_day": {
-  "band": "Critical",
-  "facts": "PAT004 · Critical · score 25 · 2 signals",
-  "story": "In this planted test scheme, companies owned each other in a loop, so ownership led back to where it began and control was hard to see. Each ownership stake looked ordinary. NEXUS followed the stakes around the loop. The case scored 25 (Critical), and its strongest single signal was a counterparty that matched a watch list. It was referred to the nominated officer for a suspicious activity report.",
-  "title": "Hidden network"
- },
+ "case_of_day": null,
  "dashboard": {
   "backlog": [
-   {
-    "day": "2026-11-13",
-    "new_breaches": 7,
-    "unassigned": 2264
-   },
    {
     "day": "2026-11-16",
     "new_breaches": 20,
@@ -114,19 +104,14 @@
     "day": "2026-12-10",
     "new_breaches": 0,
     "unassigned": 244
+   },
+   {
+    "day": "2026-12-11",
+    "new_breaches": 0,
+    "unassigned": 244
    }
   ],
   "flow": [
-   {
-    "by_band": {
-     "Critical": 6,
-     "High": 0,
-     "Medium": 0
-    },
-    "day": "2026-11-13",
-    "sars": 4,
-    "state": "ok"
-   },
    {
     "by_band": {
      "Critical": 8,
@@ -316,15 +301,25 @@
     "day": "2026-12-10",
     "sars": 13,
     "state": "ok"
+   },
+   {
+    "by_band": {
+     "Critical": 5,
+     "High": 0,
+     "Medium": 1
+    },
+    "day": "2026-12-11",
+    "sars": 5,
+    "state": "ok"
    }
   ],
   "kpis": {
    "new_breaches": 0,
-   "new_cases": 17,
+   "new_cases": 6,
    "new_cases_opening": false,
-   "sars_to_date": 1106,
+   "sars_to_date": 1111,
    "unassigned": 244,
-   "unassigned_change": 1
+   "unassigned_change": 0
   },
   "notes": {
    "bands": "Case severity and alert severity are separate scales.",
@@ -520,22 +515,13 @@
      "stage": "Submitted"
     },
     {
-     "count": 1105,
+     "count": 1110,
      "stage": "Acknowledged"
     }
    ]
   }
  },
  "days": [
-  {
-   "alerts": 1500,
-   "day": "2026-11-13",
-   "decided": 5,
-   "opening_load": false,
-   "reason": null,
-   "recovered_on": null,
-   "status": "ok"
-  },
   {
    "alerts": 1500,
    "day": "2026-11-16",
@@ -706,10 +692,29 @@
    "reason": null,
    "recovered_on": null,
    "status": "ok"
+  },
+  {
+   "alerts": 1400,
+   "day": "2026-12-11",
+   "decided": 6,
+   "opening_load": false,
+   "reason": null,
+   "recovered_on": null,
+   "status": "ok"
   }
  ],
  "engineering": {
   "history": [
+   {
+    "days": [
+     "2026-12-11"
+    ],
+    "outcome": "OK",
+    "reason": "",
+    "run": "2026-12-14T05-30-00",
+    "seconds": 1288.2,
+    "slowest_step": "batch"
+   },
    {
     "days": [
      "2026-12-10"
@@ -899,16 +904,6 @@
     "run": "2026-11-17T05-30-00",
     "seconds": 324.0,
     "slowest_step": "batch"
-   },
-   {
-    "days": [
-     "2026-11-13"
-    ],
-    "outcome": "OK",
-    "reason": "",
-    "run": "2026-11-16T05-30-00",
-    "seconds": 351.8,
-    "slowest_step": "batch"
    }
   ],
   "phases": [
@@ -947,7 +942,7 @@
     248,
     248,
     248,
-    248,
+    249,
     249
    ],
    "breaches_today": 0,
@@ -971,7 +966,7 @@
     "of": 8
    },
    "runs": {
-    "avg_seconds": 975.2,
+    "avg_seconds": 1022.0,
     "clean": 20,
     "of": 20
    }
@@ -979,8 +974,170 @@
  },
  "estate": "living-01",
  "learning": {
-  "as_of": "2026-11-28T19:00:00+00:00",
+  "as_of": "2026-12-11T16:00:00+00:00",
   "events": [
+   {
+    "at": "2026-12-11T16:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-42 of BA003: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-12-11T16:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-43 of BA008: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-12-11T16:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-39 of PAT007: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-12-11T16:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-40 of SAN002: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-12-11T16:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-36 of SAN003: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-12-11T16:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-35 of SAN004: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-12-11T16:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-37 of SAN004: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-12-11T16:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-41 of SAN004: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-12-11T16:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-38 of SAN007: closed, unchanged",
+    "kind": "rereview_closed"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": "U.S. Department of Justice, Office of Public Affairs · Office of Public Affairs",
+    "internal": "corroborates BA003",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-42 of BA003: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": "U.S. Department of Justice, Office of Public Affairs · Office of Public Affairs",
+    "internal": "corroborates BA008",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-43 of BA008: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": "U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC) · Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related",
+    "internal": "corroborates PAT007",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-39 of PAT007: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": "U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC) · Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related",
+    "internal": "corroborates SAN002",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-40 of SAN002: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": "U.S. Department of Justice, Office of Public Affairs · Office of Public Affairs",
+    "internal": "corroborates SAN003",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-36 of SAN003: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": "U.S. Department of Justice, Office of Public Affairs · Office of Public Affairs",
+    "internal": "corroborates SAN004",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": "U.S. Department of Justice, Office of Public Affairs · Office of Public Affairs",
+    "internal": "corroborates SAN004",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": "U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC) · Iran-related Designations; Counter Terrorism Designations and Designation Removal; Counter Narcotics and Russia-related",
+    "internal": "corroborates SAN004",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-35 of SAN004: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-37 of SAN004: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-41 of SAN004: raised",
+    "kind": "rereview_raised"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": "U.S. Department of Justice, Office of Public Affairs · Office of Public Affairs",
+    "internal": "corroborates SAN007",
+    "kind": "corroboration"
+   },
+   {
+    "at": "2026-12-11T15:00:00+00:00",
+    "external": null,
+    "internal": "Re-review RR-38 of SAN007: raised",
+    "kind": "rereview_raised"
+   },
    {
     "at": "2026-11-28T19:00:00+00:00",
     "external": null,
@@ -1524,22 +1681,22 @@
   ]
  },
  "living_since": "2026-10-15",
- "no_scheme_text": null,
+ "no_scheme_text": "No planted scheme surfaced today",
  "provenance": {
   "authority": "LOCKED",
-  "fc10_commit": "c8724f81985ef7a4a48e6ba0e3e19aa8deb8175c",
-  "run_id": "2026-12-11T05-30-02",
+  "fc10_commit": "650ad4bbf9c0e8d5b5e009e31797c729916cd7ab",
+  "run_id": "2026-12-14T05-30-00",
   "titles_from": "fc-08"
  },
- "published_at": "2026-12-11T05:54:03+00:00",
+ "published_at": "2026-12-14T05:53:59+00:00",
  "pulse_note": null,
  "queue_statement": {
   "figures": {
    "analysts": 20,
-   "arrived": 17,
+   "arrived": 6,
    "cap_open_cases_per_analyst": 25,
    "capacity_per_day": 400,
-   "decided": 16,
+   "decided": 6,
    "decisions_per_analyst_per_day": 20,
    "grown_days": 0,
    "open": 249,
@@ -1547,26 +1704,26 @@
    "sar_overdue": 0,
    "working": 5
   },
-  "text": "Queue today: 249 cases open, 17 arrived and 16 were decided. 244 of the open cases are sanctions-lane cases which this simulation shows but does not work, so the working queue is 5. No SAR deadline is overdue. The simulated team is 20 analysts deciding up to 20 cases a day each, 400 a day, with a limit of 25 open cases each."
+  "text": "Queue today: 249 cases open, 6 arrived and 6 were decided. 244 of the open cases are sanctions-lane cases which this simulation shows but does not work, so the working queue is 5. No SAR deadline is overdue. The simulated team is 20 analysts deciding up to 20 cases a day each, 400 a day, with a limit of 25 open cases each."
  },
  "risk": {
-  "critical": 14,
+  "critical": 5,
   "days_known": 20,
-  "level": "Severe",
-  "reason": "Critical cases 14 vs a usual 7.6 · SAR referrals 13 vs a usual 6.9",
-  "sars": 13,
-  "usual_critical": 7.6,
-  "usual_sars": 6.882352941176471
+  "level": "Normal",
+  "reason": "Critical cases 5 vs a usual 8 · SAR referrals 5 vs a usual 7.4",
+  "sars": 5,
+  "usual_critical": 7.95,
+  "usual_sars": 7.352941176470588
  },
  "running": {
-  "as_of": "2026-12-11T05:51:36+00:00",
-  "avg_seconds": 975.2,
+  "as_of": "2026-12-14T05:51:32+00:00",
+  "avg_seconds": 1022.0,
   "clean": 20,
   "of": 20
  },
  "schema": 2,
  "stable": {
-  "as_of": "2026-12-06T06:19:14+00:00",
+  "as_of": "2026-12-13T06:19:38+00:00",
   "reason": null,
   "verdict": "CHANGED"
  },
@@ -1574,17 +1731,17 @@
   "honesty": "A simulated bank, run every business morning at 05:30 the way a production monitoring system would be. It catches the laundering planted in it.",
   "of": 20,
   "on_time": 20,
-  "reporting_day": "2026-12-10",
-  "reporting_label": "Thursday's activity, processed Friday 05:30 UK time",
+  "reporting_day": "2026-12-11",
+  "reporting_label": "Friday's activity, processed Monday 05:30 UK time",
   "running": true
  },
  "synthetic": true,
  "today": {
-  "critical": 14,
-  "day": "2026-12-10",
+  "critical": 5,
+  "day": "2026-12-11",
   "intake_transactions": 400,
-  "new_cases": 17,
-  "run_seconds": 1291.5,
-  "sars": 13
+  "new_cases": 6,
+  "run_seconds": 1288.2,
+  "sars": 5
  }
 }
