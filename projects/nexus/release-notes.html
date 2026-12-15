@@ -98,11 +98,13 @@ table.mx .neg{color:#c9b6a0}
     console and the regulators' advisories checked against the typologies. The full delivery record, wave by wave, is in the
     <a href="stage-catalogue.html" style="color:var(--blue)">stage catalogue</a>.
   </p>
-  <div class="updated">Updated <b>14 December 2026</b> · Beta v2.3 · 16,689 tests passed, 0 failed, CI-gated</div>
+  <div class="updated">Updated <b>15 December 2026</b> · Beta v2.3 · 16,711 tests passed, 0 failed, CI-gated</div>
 
   <section class="section" id="since-v2-3">
     <h2>Since Beta v2.3</h2>
     <div class="ladder">
+
+      <div class="step"><div class="n">✦</div><div class="bt">The copilot says which step is illustrative, and the nightly tests fit their time limit<small>In the <a href="runtime-demo/console.html#copilot-silverline" style="color:var(--blue)">investigator console&rsquo;s copilot</a>, the nominated officer&rsquo;s decision step now says that it illustrates how a report on the case could be reviewed and submitted, and that it is not recorded on the case log. For two of the three showcase cases that step is one the case log&rsquo;s own rules would refuse, so it is registered as a known limit rather than shown as a recorded decision. The nightly test run, which ran the whole suite four times in one job and could reach GitHub&rsquo;s six-hour limit, now runs its repeat checks as a separate job. On the bank&rsquo;s internal console, every case an analyst holds now opens in the investigator workspace from a direct link. Each fix came with a test that was seen to fail first. No demo score, band or rank moved. All data is synthetic. Landed on 15 December.</small></div><span class="pill built">Live</span></div>
 
       <div class="step"><div class="n">✦</div><div class="bt">A case no longer lists its own subject as a connected party, and the status pages&rsquo; figures are checked<small>Two analytics, the ownership-evasion sanctions check and the network typologies, could list the party under investigation among its own connected parties when the subject&rsquo;s identifier was written in a different form; they now compare like with like, so the subject is left out and the connected-party count is one lower where it was wrong. The same fault in fifteen other analytics is registered as its own defect and stays open. The hand-written status pages are now checked too: their test count against today&rsquo;s, their open-defect counts against the register, and the Stage Catalogue&rsquo;s two dates against each other. Each fix came with a test that was seen to fail first. No demo score, band or rank moved. All data is synthetic. Landed on 14 December.</small></div><span class="pill built">Live</span></div>
 
@@ -126,7 +128,7 @@ table.mx .neg{color:#c9b6a0}
 
       <div class="step"><div class="n">✦</div><div class="bt">The workspace recommends what the governed rule recommends<small>In the <a href="runtime-demo/console.html" style="color:var(--blue)">investigator console</a>, the Decision panel&rsquo;s recommendation is now the answer of the same governed disposition rule that the case files, the copilot and the risk report use, instead of a label drawn from the band alone. The five public cases keep their headline: Escalate on four, Investigate on Deltaforge Metals. <a href="runtime-demo/console.html#copilot-crans" style="color:var(--blue)">Crans Resources</a>, a Critical case, now reads Escalate in its copilot, not Investigate. No score, band or rank moved. All data is synthetic. Landed with Beta v2.3.</small></div><span class="pill built">Live</span></div>
 
-      <div class="step next"><div class="n">◆</div><div class="bt">A test phase before the next features<small>From 19 October new features are frozen for about twelve weeks while the platform is tested in six phases. Agents run test packages every night against a fixed baseline, and each new test is seen to fail before it is trusted: the suite has grown from 6,377 tests to 20,657, all 58 typology engines are package-tested, and 287 of 326 registered defects are closed. The expected outcomes for the realistic test estate are written from the typology doctrine, never from the code, and signed off typology by typology. At day 57 of about 84 &mdash; <a href="testing.html" style="color:var(--blue)">status by phase</a>.</small></div><span class="pill next">In progress</span></div>
+      <div class="step next"><div class="n">◆</div><div class="bt">A test phase before the next features<small>From 19 October new features are frozen for about twelve weeks while the platform is tested in six phases. Agents run test packages every night against a fixed baseline, and each new test is seen to fail before it is trusted: the suite has grown from 6,377 tests to 20,680, all 58 typology engines are package-tested, and 290 of 330 registered defects are closed. The expected outcomes for the realistic test estate are written from the typology doctrine, never from the code, and signed off typology by typology. At day 58 of about 84 &mdash; <a href="testing.html" style="color:var(--blue)">status by phase</a>.</small></div><span class="pill next">In progress</span></div>
 
     </div>
   </section>
@@ -182,7 +184,7 @@ table.mx .neg{color:#c9b6a0}
   </section>
 
   <div class="foot">
-    NEXUS · Beta v2.3 release notes · updated 2026-12-14 —
+    NEXUS · Beta v2.3 release notes · updated 2026-12-15 —
     <a href="stage-catalogue.html">stage catalogue →</a> · <a href="platform-roadmap.html">roadmap →</a>
   </div>
 
