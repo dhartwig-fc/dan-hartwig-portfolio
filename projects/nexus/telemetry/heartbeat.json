@@ -2,24 +2,14 @@
  "also_caught": [],
  "archive": {
   "latest": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "state": "shipped"
   },
   "not_safe": 1
  },
- "case_of_day": {
-  "band": "Medium",
-  "facts": "PAT008 · Medium · score 30 · 2 signals",
-  "story": "In this planted test scheme, a group of vessels, owners and managers formed a network that behaved like a hidden fleet, obscuring who owned the ships and where cargo came from. Each ship looked ordinary alone. NEXUS connected the network. The case scored 30 (Medium), and its strongest single signal was a payment well above the usual size. It had not been referred for a suspicious activity report when this run finished.",
-  "title": "Hidden network"
- },
+ "case_of_day": null,
  "dashboard": {
   "backlog": [
-   {
-    "day": "2026-11-17",
-    "new_breaches": 5,
-    "unassigned": 2270
-   },
    {
     "day": "2026-11-18",
     "new_breaches": 5,
@@ -114,19 +104,14 @@
     "day": "2026-12-14",
     "new_breaches": 1,
     "unassigned": 244
+   },
+   {
+    "day": "2026-12-15",
+    "new_breaches": 0,
+    "unassigned": 244
    }
   ],
   "flow": [
-   {
-    "by_band": {
-     "Critical": 8,
-     "High": 0,
-     "Medium": 0
-    },
-    "day": "2026-11-17",
-    "sars": 4,
-    "state": "ok"
-   },
    {
     "by_band": {
      "Critical": 7,
@@ -316,13 +301,23 @@
     "day": "2026-12-14",
     "sars": 5,
     "state": "ok"
+   },
+   {
+    "by_band": {
+     "Critical": 9,
+     "High": 0,
+     "Medium": 1
+    },
+    "day": "2026-12-15",
+    "sars": 9,
+    "state": "ok"
    }
   ],
   "kpis": {
-   "new_breaches": 1,
-   "new_cases": 8,
+   "new_breaches": 0,
+   "new_cases": 10,
    "new_cases_opening": false,
-   "sars_to_date": 1116,
+   "sars_to_date": 1125,
    "unassigned": 244,
    "unassigned_change": 0
   },
@@ -520,22 +515,13 @@
      "stage": "Submitted"
     },
     {
-     "count": 1115,
+     "count": 1124,
      "stage": "Acknowledged"
     }
    ]
   }
  },
  "days": [
-  {
-   "alerts": 1500,
-   "day": "2026-11-17",
-   "decided": 5,
-   "opening_load": false,
-   "reason": null,
-   "recovered_on": null,
-   "status": "ok"
-  },
   {
    "alerts": 1500,
    "day": "2026-11-18",
@@ -706,10 +692,29 @@
    "reason": null,
    "recovered_on": null,
    "status": "ok"
+  },
+  {
+   "alerts": 1400,
+   "day": "2026-12-15",
+   "decided": 10,
+   "opening_load": false,
+   "reason": null,
+   "recovered_on": null,
+   "status": "ok"
   }
  ],
  "engineering": {
   "history": [
+   {
+    "days": [
+     "2026-12-15"
+    ],
+    "outcome": "OK",
+    "reason": "",
+    "run": "2026-12-16T05-30-01",
+    "seconds": 1506.1,
+    "slowest_step": "batch"
+   },
    {
     "days": [
      "2026-12-14"
@@ -899,16 +904,6 @@
     "run": "2026-11-19T05-30-01",
     "seconds": 647.3,
     "slowest_step": "batch"
-   },
-   {
-    "days": [
-     "2026-11-17"
-    ],
-    "outcome": "OK",
-    "reason": "",
-    "run": "2026-11-18T05-30-00",
-    "seconds": 387.3,
-    "slowest_step": "batch"
    }
   ],
   "phases": [
@@ -945,12 +940,12 @@
   "queue": {
    "backlog_trend": [
     248,
-    248,
+    249,
     249,
     249,
     249
    ],
-   "breaches_today": 1,
+   "breaches_today": 0,
    "open": 249,
    "qa_open": 1271,
    "sanctions_open": 244,
@@ -971,7 +966,7 @@
     "of": 8
    },
    "runs": {
-    "avg_seconds": 1076.1,
+    "avg_seconds": 1132.0,
     "clean": 20,
     "of": 20
    }
@@ -1686,22 +1681,22 @@
   ]
  },
  "living_since": "2026-10-15",
- "no_scheme_text": null,
+ "no_scheme_text": "No planted scheme surfaced today",
  "provenance": {
   "authority": "LOCKED",
-  "fc10_commit": "1ac2dedf4651b21e0a0ed56b0bef70f53f5e6f25",
-  "run_id": "2026-12-15T05-30-00",
+  "fc10_commit": "0400b2a810ca377aaee20196d3837bc503e08025",
+  "run_id": "2026-12-16T05-30-01",
   "titles_from": "fc-08"
  },
- "published_at": "2026-12-15T05:56:10+00:00",
+ "published_at": "2026-12-16T05:57:51+00:00",
  "pulse_note": null,
  "queue_statement": {
   "figures": {
    "analysts": 20,
-   "arrived": 8,
+   "arrived": 10,
    "cap_open_cases_per_analyst": 25,
    "capacity_per_day": 400,
-   "decided": 8,
+   "decided": 10,
    "decisions_per_analyst_per_day": 20,
    "grown_days": 0,
    "open": 249,
@@ -1709,20 +1704,20 @@
    "sar_overdue": 0,
    "working": 5
   },
-  "text": "Queue today: 249 cases open, 8 arrived and 8 were decided. 244 of the open cases are sanctions-lane cases which this simulation shows but does not work, so the working queue is 5. No SAR deadline is overdue. The simulated team is 20 analysts deciding up to 20 cases a day each, 400 a day, with a limit of 25 open cases each."
+  "text": "Queue today: 249 cases open, 10 arrived and 10 were decided. 244 of the open cases are sanctions-lane cases which this simulation shows but does not work, so the working queue is 5. No SAR deadline is overdue. The simulated team is 20 analysts deciding up to 20 cases a day each, 400 a day, with a limit of 25 open cases each."
  },
  "risk": {
-  "critical": 5,
+  "critical": 9,
   "days_known": 20,
-  "level": "Normal",
-  "reason": "Critical cases 5 vs a usual 7.9 · SAR referrals 5 vs a usual 7.4",
-  "sars": 5,
-  "usual_critical": 7.9,
+  "level": "Elevated",
+  "reason": "Critical cases 9 vs a usual 7.8 · SAR referrals 9 vs a usual 7.4",
+  "sars": 9,
+  "usual_critical": 7.75,
   "usual_sars": 7.411764705882353
  },
  "running": {
-  "as_of": "2026-12-15T05:53:29+00:00",
-  "avg_seconds": 1076.1,
+  "as_of": "2026-12-16T05:55:10+00:00",
+  "avg_seconds": 1132.0,
   "clean": 20,
   "of": 20
  },
@@ -1736,17 +1731,17 @@
   "honesty": "A simulated bank, run every business morning at 05:30 the way a production monitoring system would be. It catches the laundering planted in it.",
   "of": 20,
   "on_time": 20,
-  "reporting_day": "2026-12-14",
-  "reporting_label": "Monday's activity, processed Tuesday 05:30 UK time",
+  "reporting_day": "2026-12-15",
+  "reporting_label": "Tuesday's activity, processed Wednesday 05:30 UK time",
   "running": true
  },
  "synthetic": true,
  "today": {
-  "critical": 5,
-  "day": "2026-12-14",
+  "critical": 9,
+  "day": "2026-12-15",
   "intake_transactions": 400,
-  "new_cases": 8,
-  "run_seconds": 1405.4,
-  "sars": 5
+  "new_cases": 10,
+  "run_seconds": 1506.1,
+  "sars": 9
  }
 }
